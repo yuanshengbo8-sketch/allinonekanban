@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>All-in-One Kanban — International Student Academic Dashboard</title>
+    <meta
+      name="description"
+      content="All-in-One Kanban is a week grid, course cards, and per-course AI tutor for international students who live in Canvas. Try it at allinonekanban.com."
+    />
+    <link rel="canonical" href="https://allinonekanban.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="All-in-One Kanban" />
+    <meta
+      property="og:description"
+      content="International student academic dashboard: week grid, course cards, and a per-course AI tutor."
+    />
+    <meta property="og:url" content="https://allinonekanban.com/" />
+    <meta
+      property="og:image"
+      content="https://allinonekanban.com/allinone-guide-images/07-week-gantt.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="All-in-One Kanban" />
+    <meta
+      name="twitter:description"
+      content="International student academic dashboard. Open the live app at allinonekanban.com."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f4f6fb;
+        --card: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: rgba(15, 23, 42, 0.08);
+        --accent: #2563eb;
+        --accent-ink: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1220;
+          --card: #111a2b;
+          --ink: #e8eefc;
+          --muted: #9fb0c9;
+          --line: rgba(232, 238, 252, 0.1);
+          --accent: #60a5fa;
+          --accent-ink: #0b1220;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+      .hero,
+      .panel {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 28px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+      }
+      .kicker {
+        margin: 0 0 12px;
+        color: var(--muted);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        font-size: 0.78rem;
+      }
+      .lead {
+        margin: 0 0 20px;
+        color: var(--muted);
+        max-width: 42rem;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      a.btn {
+        display: inline-block;
+        text-decoration: none;
+        border-radius: 999px;
+        padding: 10px 16px;
+        font-weight: 600;
+      }
+      a.primary {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+      a.ghost {
+        color: var(--accent);
+        border: 1px solid var(--accent);
+      }
+      .langs {
+        display: flex;
+        gap: 10px;
+        margin: 18px 0 0;
+        font-size: 0.92rem;
+      }
+      .grid {
+        display: grid;
+        gap: 16px;
+        margin-top: 20px;
+      }
+      @media (min-width: 760px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 1.2rem;
+      }
+      ul {
+        margin: 0;
+        padding-left: 1.15rem;
+      }
+      figure {
+        margin: 20px 0 0;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: #0f172a;
+      }
+      figcaption {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      footer {
+        margin-top: 22px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="kicker">Student Copilot Dashboard</p>
+        <h1>All-in-One Kanban</h1>
+        <p class="lead">
+          International student academic dashboard for Canvas users: a week
+          grid, course cards, and a per-course AI tutor. Built for WashU and
+          similar schools.
+        </p>
+        <p class="lead" lang="zh">
+          面向使用 Canvas 的高校学生：一张周课表、课程卡片、每门课的 AI 助教。
+          把碎片化的 Syllabus、课表和截止日期收成一张能干活的周视图。
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="https://allinonekanban.com/">Open the live app</a>
+          <a class="btn ghost" href="https://allinonekanban.com/">打开官网</a>
+        </div>
+        <div class="langs">
+          <a href="#en">English</a>
+          <a href="#zh">中文</a>
+        </div>
+      </section>
+
+      <figure>
+        <img
+          src="https://allinonekanban.com/allinone-guide-images/07-week-gantt.png"
+          alt="All-in-One Kanban week Gantt view with course blocks and a preparation zone"
+        />
+        <figcaption>Week Gantt · 周甘特图</figcaption>
+      </figure>
+
+      <section class="grid">
+        <article class="panel" id="en">
+          <h2>What you get</h2>
+          <ul>
+            <li>Week Gantt and Today View with live deadline countdowns</li>
+            <li>Course cards with syllabus, files, and an AI tutor</li>
+            <li>QUICK ACCESS shortcuts to Outlook, Workday, Canvas, GroupMe</li>
+            <li>Natural-language AI Tasks that append — they do not wipe your grid</li>
+            <li>Guest try-out, or sign in so the schedule survives refresh</li>
+          </ul>
+        </article>
+        <article class="panel" id="zh" lang="zh">
+          <h2>能做什么</h2>
+          <ul>
+            <li>周甘特图与今日视图，Canvas Deadline 实时倒计时</li>
+            <li>课程卡片：大纲、文件、每门课 AI 助教</li>
+            <li>QUICK ACCESS 一键跳转 Outlook、Workday、Canvas、GroupMe</li>
+            <li>AI Tasks 用自然语言追加日程，不会清空已有课表</li>
+            <li>可游客试用；登录后刷新课表仍会保留</li>
+          </ul>
+        </article>
+      </section>
+
+      <figure>
+        <img
+          src="https://allinonekanban.com/allinone-guide-images/08-today-view.png"
+          alt="Today View showing Canvas deadlines and upcoming countdown timers"
+        />
+        <figcaption>Today View · 今日视图</figcaption>
+      </figure>
+
+      <footer>
+        Production app:
+        <a href="https://allinonekanban.com/">https://allinonekanban.com</a>
+        · This GitHub Pages site is a public landing page only, not the full
+        product source.
+      </footer>
+    </main>
+  </body>
+</html>

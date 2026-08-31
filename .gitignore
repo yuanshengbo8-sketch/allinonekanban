@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pem
+credentials.json
+token.json
+.DS_Store
+Thumbs.db
+node_modules/
+.venv/
